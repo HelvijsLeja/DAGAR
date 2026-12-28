@@ -4,7 +4,7 @@ import { useLanguage } from "../LanguageContext";
 import Rune from "./Rune";
 
 export default function Footer() {
-  const { t } = useLanguage();
+  const { t, lang } = useLanguage();
   const tel = common.contact.phone.replace(/\s/g, "");
 
   return (
@@ -54,6 +54,9 @@ export default function Footer() {
         <div className="mt-20 flex flex-col gap-4 border-t border-sage-800 pt-8 text-sm text-sage-400 sm:flex-row sm:items-center sm:justify-between">
           <span>
             © {new Date().getFullYear()} {t.companyLegal}. {t.footer.rights}
+            <span className="mt-1 block">
+              {lang === "lv" ? "Reģ. Nr." : "Reg. No."} {common.company.regNr} · {common.company.legalAddress}
+            </span>
           </span>
           <div className="flex items-center gap-6">
             <Link to="/privatuma-politika" className="transition-colors hover:text-white">

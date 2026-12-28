@@ -1,6 +1,6 @@
 import { useEffect } from "react";
 import { Outlet, useLocation } from "react-router-dom";
-import { LanguageProvider } from "./LanguageContext";
+import { LanguageProvider, useLanguage } from "./LanguageContext";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 
@@ -13,12 +13,22 @@ function ScrollToTop() {
   return null;
 }
 
+function SkipLink() {
+  const { lang } = useLanguage();
+  return (
+    <a href="#main" className="skip-link">
+      {lang === "lv" ? "Pāriet uz saturu" : "Skip to content"}
+    </a>
+  );
+}
+
 export default function Layout() {
   return (
     <LanguageProvider>
       <ScrollToTop />
+      <SkipLink />
       <Navbar />
-      <main>
+      <main id="main" tabIndex={-1}>
         <Outlet />
       </main>
       <Footer />

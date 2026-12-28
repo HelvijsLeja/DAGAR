@@ -18,7 +18,7 @@ export default function Process() {
         <ol className="mt-16 grid gap-x-10 gap-y-12 sm:grid-cols-2 lg:grid-cols-4">
           {t.process.steps.map((step, i) => (
             <li key={step.title} className="relative">
-              <div className="font-serif text-3xl text-sage-400">
+              <div className="font-serif text-3xl text-sage-600">
                 {String(i + 1).padStart(2, "0")}
               </div>
               <div className="mt-4 h-px w-10 bg-sage-300" />

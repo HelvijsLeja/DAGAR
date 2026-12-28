@@ -27,7 +27,7 @@ export default function Services() {
                   isLastOdd ? "sm:col-span-2" : ""
                 }`}
               >
-                <span className="font-serif text-2xl text-sage-400">
+                <span className="font-serif text-2xl text-sage-600">
                   {String(i + 1).padStart(2, "0")}
                 </span>
                 <h3 className="mt-4 text-xl font-semibold text-ink">{s.title}</h3>
