@@ -40,14 +40,14 @@ export default function Navbar() {
   ];
 
   return (
-    <header className="absolute inset-x-0 top-0 z-50">
+    <header className={`absolute inset-x-0 top-0 z-50 ${open ? "max-lg:bg-sage-50 max-lg:shadow-lg" : ""}`}>
       <nav className="container flex h-20 items-center justify-between">
         <Link to="/" className="flex items-center gap-3 text-ink">
           <Rune className="h-7 w-7" strokeWidth={9} />
           <span className="text-lg font-semibold tracking-widest2">{common.companyName}</span>
         </Link>
 
-        <div className="hidden items-center gap-10 md:flex">
+        <div className="hidden items-center gap-10 lg:flex">
           <ul className="flex items-center gap-10">
             {links.map((l) => (
               <li key={l.href}>
@@ -64,7 +64,7 @@ export default function Navbar() {
           <LangToggle />
         </div>
 
-        <div className="flex items-center gap-5 md:hidden">
+        <div className="flex items-center gap-5 lg:hidden">
           <LangToggle />
           <button
             className="-mr-2 p-2 text-ink"
@@ -83,7 +83,7 @@ export default function Navbar() {
       </nav>
 
       {open && (
-        <ul className="container flex flex-col gap-1 pb-4 md:hidden">
+        <ul className="container flex flex-col gap-1 pb-4 lg:hidden">
           {links.map((l) => (
             <li key={l.href}>
               <a

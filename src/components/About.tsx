@@ -5,7 +5,7 @@ export default function About() {
 
   return (
     <section id="about" className="bg-sage-50 py-28">
-      <div className="container grid gap-14 md:grid-cols-12 md:gap-20">
+      <div className="container grid gap-14 md:grid-cols-12 md:gap-10 lg:gap-20">
         <div className="md:col-span-4">
           <span className="text-xs font-semibold uppercase tracking-widest2 text-sage-600">
             {t.about.lead}
