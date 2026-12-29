@@ -110,15 +110,15 @@ export const translations: Record<Lang, Content> = {
         },
         {
           title: "Ražošana",
-          text: "Projektu vadība un konsultācijas ražošanas nozarē.",
+          text: "Ražošanas procesu audits, uzraudzība un optimizācija.",
         },
         {
           title: "Nekustamais īpašums",
-          text: "Projektu vadība un konsultācijas nekustamā īpašuma nozarē.",
+          text: "Nekustamā īpašuma projektu audits, uzraudzība un optimizācija.",
         },
         {
           title: "Mazumtirdzniecība",
-          text: "Projektu vadība un konsultācijas mazumtirdzniecībā.",
+          text: "Mazumtirdzniecības procesu audits, uzraudzība un optimizācija.",
         },
         {
           title: "IKT",
@@ -219,15 +219,15 @@ export const translations: Record<Lang, Content> = {
         },
         {
           title: "Manufacturing",
-          text: "Project management and consulting in manufacturing.",
+          text: "Audit, monitoring and optimization of manufacturing processes.",
         },
         {
           title: "Real Estate",
-          text: "Project management and consulting in real estate.",
+          text: "Audit, supervision and optimization of real estate projects.",
         },
         {
           title: "Retail",
-          text: "Project management and consulting in retail.",
+          text: "Audit, monitoring and optimization of retail processes.",
         },
         {
           title: "ICT",
