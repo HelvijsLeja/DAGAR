@@ -114,7 +114,7 @@ export const translations: Record<Lang, Content> = {
         },
         {
           title: "Nekustamais īpašums",
-          text: "Nekustamā īpašuma projektu audits, uzraudzība un optimizācija.",
+          text: "Nekustamo īpašumu attīstības projektu audits un izvērtēšana.",
         },
         {
           title: "Mazumtirdzniecība",
@@ -223,7 +223,7 @@ export const translations: Record<Lang, Content> = {
         },
         {
           title: "Real Estate",
-          text: "Audit, supervision and optimization of real estate projects.",
+          text: "Audit and assessment of real estate development projects.",
         },
         {
           title: "Retail",
