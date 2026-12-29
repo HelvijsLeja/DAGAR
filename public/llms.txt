@@ -1,25 +1,24 @@
 # SIA DAGAR
 
-> SIA DAGAR (DAGAR) is a Latvia-based company providing project management and
-> consulting services since 2012, headquartered in Riga. It runs projects
-> worldwide; experience to date covers Latvia, Poland, Ukraine, Lithuania and Estonia.
+> SIA DAGAR (DAGAR) is a Latvia-based company, operating since 2012 and
+> headquartered in Riga. It manages energy and business development projects,
+> supplies industrial gases and equipment, and audits manufacturing, real estate
+> and retail businesses. Experience to date covers Latvia, Poland, Ukraine,
+> Lithuania and Estonia.
 
 ## About
 
-DAGAR delivers full-cycle project management and consulting. The company works
-with clients internationally and focuses on reliable, on-time delivery with a
-focused approach in every industry.
+SIA DAGAR has been operating since 2012. Its main focus is energy: industrial
+gases and renewable energy. It also manages product development and ICT projects.
 
-## Services (project management & consulting in these areas)
+## Services (project management, supply and audits in six areas)
 
-- Energy: industrial gas supply. Renewable energy project management.
-- Industrial Equipment: supply of industrial equipment.
-- Manufacturing: audit, monitoring and optimization of manufacturing processes.
-- Real Estate: audit and assessment of real estate development projects.
-- Retail: audit, monitoring and optimization of retail processes.
-- ICT: information and communication technology solutions and projects.
-
-Business and product development projects are run in these industries.
+- Energy: supply of industrial gases and management of renewable energy projects.
+- Industrial Equipment: sourcing and supply of equipment for production.
+- Manufacturing: process audit that shows where time and money are lost, and help to fix it.
+- Real Estate: assessment of a development project before you invest in it.
+- Retail: audit and monitoring of sales processes, and help to improve them.
+- ICT: management of IT and communications projects and selection of solutions.
 
 ## Experience to date
 
@@ -33,7 +32,7 @@ Latvia (LV), Poland (PL), Ukraine (UA), Lithuania (LT), Estonia (EE).
 
 ## FAQ
 
-- What does DAGAR do? Project management and consulting in energy, business development, product development and ICT.
+- What does DAGAR do? Manages energy and business development projects, supplies industrial gases and equipment, and audits manufacturing, real estate and retail businesses.
 - Which industries? Energy (industrial gas supply; renewable energy project management), real estate, retail, manufacturing and ICT. We also supply industrial equipment.
 - Where does DAGAR have experience? Projects run worldwide; experience to date: Latvia, Poland, Ukraine, Lithuania and Estonia.
 - How long operating? Since 2012, headquartered in Riga, Latvia.

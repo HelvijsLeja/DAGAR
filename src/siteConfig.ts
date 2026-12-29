@@ -90,39 +90,39 @@ export const translations: Record<Lang, Content> = {
       lead: "Kopš 2012. gada",
       heading: "Par mums",
       intro:
-        "SIA DAGAR kopš 2012. gada vada projektus un konsultē uzņēmumus visā pasaulē.",
-      body: "Vadām projektus no idejas līdz rezultātam. Galvenā joma ir enerģētika: industriālās gāzes un atjaunojamā enerģētika. Strādājam arī biznesa attīstības, produktu attīstības un IKT projektos.",
+        "SIA DAGAR strādā kopš 2012. gada.",
+      body: "Galvenā joma ir enerģētika: industriālās gāzes un atjaunojamā enerģētika. Vadām arī produktu attīstības un IKT projektus.",
       marketsLabel: "Līdzšinējā pieredze",
       markets: ["Latvija", "Polija", "Ukraina", "Lietuva", "Igaunija"],
     },
     services: {
       eyebrow: "Ko mēs darām",
       heading: "Pakalpojumi",
-      lead: "Biznesa un produktu attīstības projektus vadām šādās nozarēs:",
+      lead: "Projektu vadība, piegādes un audits sešās jomās:",
       items: [
         {
           title: "Enerģētika",
-          text: "Industriālo gāzu piegāde. Atjaunojamās enerģētikas projektu vadība.",
+          text: "Piegādājam industriālās gāzes un vadām atjaunojamās enerģētikas projektus.",
         },
         {
           title: "Industriālais aprīkojums",
-          text: "Industriālā aprīkojuma piegāde.",
+          text: "Atrodam un piegādājam aprīkojumu jūsu ražošanai.",
         },
         {
           title: "Ražošana",
-          text: "Ražošanas procesu audits, uzraudzība un optimizācija.",
+          text: "Pārbaudām procesus, parādām, kur zūd laiks un nauda, un palīdzam to novērst.",
         },
         {
           title: "Nekustamais īpašums",
-          text: "Nekustamo īpašumu attīstības projektu audits un izvērtēšana.",
+          text: "Izvērtējam attīstības projektu, pirms tajā ieguldāt.",
         },
         {
           title: "Mazumtirdzniecība",
-          text: "Mazumtirdzniecības procesu audits, uzraudzība un optimizācija.",
+          text: "Pārbaudām un uzraugām pārdošanas procesus un palīdzam tos uzlabot.",
         },
         {
           title: "IKT",
-          text: "Informācijas un komunikācijas tehnoloģiju risinājumi un projekti.",
+          text: "Vadām IT un sakaru projektus un piemeklējam risinājumus.",
         },
       ],
     },
@@ -142,7 +142,7 @@ export const translations: Record<Lang, Content> = {
       items: [
         {
           q: "Ko dara SIA DAGAR?",
-          a: "Sniedzam projektu vadības un konsultāciju pakalpojumus jomās: enerģētika, biznesa attīstība, produktu attīstība un IKT.",
+          a: "Vadām enerģētikas un biznesa attīstības projektus, piegādājam industriālās gāzes un aprīkojumu, veicam ražošanas, nekustamā īpašuma un mazumtirdzniecības auditus.",
         },
         {
           q: "Kādās nozarēs strādājat?",
@@ -199,39 +199,39 @@ export const translations: Record<Lang, Content> = {
       lead: "Since 2012",
       heading: "About us",
       intro:
-        "Since 2012, SIA DAGAR has managed projects and advised companies worldwide.",
-      body: "We take projects from idea to result. Our main focus is energy: industrial gases and renewable energy. We also work on business development, product development and ICT projects.",
+        "SIA DAGAR has been operating since 2012.",
+      body: "Our main focus is energy: industrial gases and renewable energy. We also manage product development and ICT projects.",
       marketsLabel: "Experience to date",
       markets: ["Latvia", "Poland", "Ukraine", "Lithuania", "Estonia"],
     },
     services: {
       eyebrow: "What we do",
       heading: "Services",
-      lead: "We run business and product development projects in these industries:",
+      lead: "Project management, supply and audits in six areas:",
       items: [
         {
           title: "Energy",
-          text: "Industrial gas supply. Renewable energy project management.",
+          text: "We supply industrial gases and manage renewable energy projects.",
         },
         {
           title: "Industrial Equipment",
-          text: "Supply of industrial equipment.",
+          text: "We source and supply equipment for your production.",
         },
         {
           title: "Manufacturing",
-          text: "Audit, monitoring and optimization of manufacturing processes.",
+          text: "We review your processes, show where time and money are lost, and help you fix it.",
         },
         {
           title: "Real Estate",
-          text: "Audit and assessment of real estate development projects.",
+          text: "We assess a development project before you invest in it.",
         },
         {
           title: "Retail",
-          text: "Audit, monitoring and optimization of retail processes.",
+          text: "We review and monitor sales processes and help improve them.",
         },
         {
           title: "ICT",
-          text: "Information and communication technology solutions and projects.",
+          text: "We manage IT and communications projects and find suitable solutions.",
         },
       ],
     },
@@ -251,7 +251,7 @@ export const translations: Record<Lang, Content> = {
       items: [
         {
           q: "What does DAGAR do?",
-          a: "We provide project management and consulting services in energy, business development, product development and ICT.",
+          a: "We manage energy and business development projects, supply industrial gases and equipment, and audit manufacturing, real estate and retail businesses.",
         },
         {
           q: "Which industries do you work in?",
