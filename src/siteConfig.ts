@@ -98,19 +98,27 @@ export const translations: Record<Lang, Content> = {
     services: {
       eyebrow: "Ko mēs darām",
       heading: "Pakalpojumi",
-      lead: "Ko piedāvājam:",
+      lead: "Biznesa un produktu attīstības projektus vadām šādās nozarēs:",
       items: [
         {
           title: "Enerģētika",
           text: "Industriālo gāzu piegāde. Atjaunojamās enerģētikas projektu vadība.",
         },
         {
-          title: "Biznesa attīstība",
-          text: "Jaunu tirgu, partnerību un izaugsmes virzienu attīstība.",
+          title: "Industriālais aprīkojums",
+          text: "Industriālā aprīkojuma piegāde.",
         },
         {
-          title: "Produktu attīstība",
-          text: "Produktu dizains un izstrāde — no koncepcijas līdz tirgum.",
+          title: "Ražošana",
+          text: "Projektu vadība un konsultācijas ražošanas nozarē.",
+        },
+        {
+          title: "Nekustamais īpašums",
+          text: "Projektu vadība un konsultācijas nekustamā īpašuma nozarē.",
+        },
+        {
+          title: "Mazumtirdzniecība",
+          text: "Projektu vadība un konsultācijas mazumtirdzniecībā.",
         },
         {
           title: "IKT",
@@ -138,7 +146,7 @@ export const translations: Record<Lang, Content> = {
         },
         {
           q: "Kādās nozarēs strādājat?",
-          a: "Enerģētika (industriālo gāzu piegāde un atjaunojamā enerģētika), nekustamais īpašums, mazumtirdzniecība, ražošana un IKT.",
+          a: "Enerģētika (industriālo gāzu piegāde un atjaunojamā enerģētika), nekustamais īpašums, mazumtirdzniecība, ražošana un IKT. Piegādājam arī industriālo aprīkojumu.",
         },
         {
           q: "Kur jums ir pieredze?",
@@ -199,19 +207,27 @@ export const translations: Record<Lang, Content> = {
     services: {
       eyebrow: "What we do",
       heading: "Services",
-      lead: "What we offer:",
+      lead: "We run business and product development projects in these industries:",
       items: [
         {
           title: "Energy",
           text: "Industrial gas supply. Renewable energy project management.",
         },
         {
-          title: "Business Development",
-          text: "Developing new markets, partnerships and growth directions.",
+          title: "Industrial Equipment",
+          text: "Supply of industrial equipment.",
         },
         {
-          title: "Product Development",
-          text: "Product design and development — from concept to market.",
+          title: "Manufacturing",
+          text: "Project management and consulting in manufacturing.",
+        },
+        {
+          title: "Real Estate",
+          text: "Project management and consulting in real estate.",
+        },
+        {
+          title: "Retail",
+          text: "Project management and consulting in retail.",
         },
         {
           title: "ICT",
@@ -239,7 +255,7 @@ export const translations: Record<Lang, Content> = {
         },
         {
           q: "Which industries do you work in?",
-          a: "Energy (industrial gas supply and renewable energy), real estate, retail, manufacturing and ICT.",
+          a: "Energy (industrial gas supply and renewable energy), real estate, retail, manufacturing and ICT. We also supply industrial equipment.",
         },
         {
           q: "Where do you have experience?",

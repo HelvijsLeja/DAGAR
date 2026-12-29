@@ -17,14 +17,14 @@ export default function Services() {
           <p className="mt-5 text-lg leading-relaxed text-ink-soft">{t.services.lead}</p>
         </div>
 
-        <div className="mt-16 grid gap-px overflow-hidden rounded-2xl border border-sage-200 bg-sage-200 sm:grid-cols-2">
+        <div className="mt-16 grid gap-px overflow-hidden rounded-2xl border border-sage-200 bg-sage-200 sm:grid-cols-2 lg:grid-cols-3">
           {items.map((s, i) => {
             const isLastOdd = i === items.length - 1 && items.length % 2 === 1;
             return (
               <div
                 key={s.title}
                 className={`group bg-white p-8 transition-colors hover:bg-sage-50 sm:p-10 ${
-                  isLastOdd ? "sm:col-span-2" : ""
+                  isLastOdd ? "sm:col-span-2 lg:col-span-1" : ""
                 }`}
               >
                 <span className="font-serif text-2xl text-sage-600">
